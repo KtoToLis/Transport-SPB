@@ -1,0 +1,18 @@
+Transport-SPB
+Copyright (C) 2026 by KtoToLis
+
+Код: 0BSD (см. файл LICENSE).
+
+Данные и внешние ресурсы действуют на собственных условиях:
+
+- Расписания, маршруты, остановки, состав парка: открытые данные
+  Санкт-Петербурга, https://data.gov.spb.ru
+  (условия использования указаны на страницах наборов данных).
+
+- Границы районов (упрощены): © участники OpenStreetMap,
+  лицензия ODbL 1.0, https://www.openstreetmap.org/copyright
+
+- Подложка карты (необязательная, по умолчанию выключена):
+  © OpenStreetMap contributors, © CARTO, https://carto.com/attribution/
+
+- Шрифты Inter, Onest, JetBrains Mono: SIL Open Font License 1.1.
